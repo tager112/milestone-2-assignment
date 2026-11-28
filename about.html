@@ -76,57 +76,9 @@
     </main>
     
     <footer>
-        <p>Tarsh Branch - Milestone 3</p>
+        <p>Tarsh Branch - Milestone 4</p>
     </footer>
 
-    <script>
-        const form = document.getElementById('contact-form');
-        const nameInput = document.getElementById('name');
-        const emailInput = document.getElementById('email');
-        const messageInput = document.getElementById('message');
-
-        const nameError = document.getElementById('name-error');
-        const emailError = document.getElementById('email-error');
-        const messageError = document.getElementById('message-error');
-        const formSuccess = document.getElementById('form-success');
-
-        form.addEventListener('submit', function(event) {
-            event.preventDefault();
-            let isValid = true;
-            formSuccess.hidden = true;
-
-            if (nameInput.value.trim() === '') {
-                nameError.hidden = false;
-                nameInput.setAttribute('aria-invalid', 'true');
-                isValid = false;
-            } else {
-                nameError.hidden = true;
-                nameInput.removeAttribute('aria-invalid');
-            }
-
-            if (emailInput.value.trim() === '' || !emailInput.value.includes('@')) {
-                emailError.hidden = false;
-                emailInput.setAttribute('aria-invalid', 'true');
-                isValid = false;
-            } else {
-                emailError.hidden = true;
-                emailInput.removeAttribute('aria-invalid');
-            }
-
-            if (messageInput.value.trim() === '') {
-                messageError.hidden = false;
-                messageInput.setAttribute('aria-invalid', 'true');
-                isValid = false;
-            } else {
-                messageError.hidden = true;
-                messageInput.removeAttribute('aria-invalid');
-            }
-
-            if (isValid) {
-                formSuccess.hidden = false;
-                form.reset();
-            }
-        });
-    </script>
+    <script src="script.js"></script>
 </body> 
 </html>
