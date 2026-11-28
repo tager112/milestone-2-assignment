@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -18,7 +18,7 @@
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
         </nav>
@@ -27,26 +27,40 @@
     <main>
         <section>
             <h2>Recent Coursework</h2>
+            <p>Filter my coursework by topic using the buttons below:</p>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+                <button type="button" class="filter-btn" data-filter="networking" aria-pressed="false">Networking</button>
+                <button type="button" class="filter-btn" data-filter="databases" aria-pressed="false">Databases</button>
+                <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+            </div>
 
             <div class="project-grid">
 
-                <article class="project-card">
+                <article class="project-card" data-category="networking">
                     <h3>Network Administration Research Paper</h3>
                     <p>A research paper breaking down the daily responsibilities, required certifications (like CompTIA A+), and career outlook for network administrators.</p>
                 </article>
 
-                <article class="project-card">
+                <article class="project-card" data-category="databases">
                     <h3>Database Sorting &amp; SQL</h3>
                     <p>Recent lab assignments writing basic SQL queries to sort and manage data.</p>
                 </article>
 
-            </div>      
+                <article class="project-card" data-category="web">
+                    <h3>Responsive IT Portfolio Website</h3>
+                    <p>A multi-page personal portfolio built with semantic HTML, CSS Grid, WCAG AA color contrast, and JavaScript interactivity.</p>
+                </article>
+
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>Tarsh Branch - Milestone 2</p>
+        <p>Tarsh Branch - Milestone 4</p>
     </footer>
-  
+
+    <script src="script.js"></script>
 </body>
 </html>
