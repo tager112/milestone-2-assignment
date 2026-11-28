@@ -17,7 +17,7 @@
         <h1>Tarsh Branch - IT Portfolio</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
@@ -34,11 +34,20 @@
 
             <a class="button" href="projects.html">View My Projects</a>
         </section>
+
+        <section class="content-box github-section">
+            <h2>Live GitHub Activity</h2>
+            <p>This section uses the JavaScript <code>fetch()</code> API to pull my live account stats directly from GitHub:</p>
+            <div id="github-profile" aria-live="polite">
+                <p>Loading live GitHub stats...</p>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>Tarsh Branch - Milestone 2</p>
+        <p>Tarsh Branch - Milestone 4</p>
     </footer>
-    
+
+    <script src="script.js"></script>
 </body>
 </html>
