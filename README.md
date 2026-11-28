@@ -17,3 +17,9 @@ I saved my black, purple, and white color scheme as :root variables at the top o
 
 Proximity: Each project title and form label sits 8px from its text or input box while separate cards and form sections have 24px of space between them, so the brain sees which items belong together.
 Similarity: Every content box and project card shares the same purple top border, white background, and rounded corners, and my buttons look the same on every page so the user knows how they work.
+
+JavaScript Interactivity (Milestone 4)
+
+Project Category Filter (projects.html): Used querySelectorAll and addEventListener on filter buttons so visitors can sort my projects by Networking, Databases, or Web Development without reloading the page.
+Contact Form Validation (about.html): Added JavaScript validation that prevents blank submissions, shows on-page error messages instead of browser alerts, and clears each error automatically as soon as the user starts typing in the field.
+Live GitHub Profile Card (index.html): Used fetch() with try/catch error handling to pull my live GitHub username and public repository count from the GitHub API.
