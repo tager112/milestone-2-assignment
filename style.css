@@ -1,299 +1,40 @@
-/* CSS Variables for Color Palette (Lecture 12) */
+/* Project Filter Buttons & Live GitHub Box (Milestone 4) */
 
-:root {
-    --primary: #000000;
-    --text-dark: #222222;
-    --accent: #6a0dad;
-    --accent-dark: #4b087a;
-    --accent-light: #c084fc;
-    --neutral: #ffffff;
-    --border-gray: #dddddd;
-    --error: #b30000;
-    --success: #1b5e20;
-}
-
-/* General page styles */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: 'Open Sans', sans-serif;
-    background-color: var(--neutral);
-    color: var(--text-dark);
-    line-height: 1.6;
-}
-
-h1, h2, h3 {
-    font-family: 'Roboto', sans-serif;
-}
-
-h2 {
-    color: var(--accent);
-    margin-top: 0;
-    margin-bottom: 16px;
-}
-
-p {
-    margin-top: 0;
-    margin-bottom: 16px;
-}
-
-
-/* Header and navigation */
-
-header {
-    background-color: var(--primary);
-    color: var(--neutral);
-    padding: 24px;
-    text-align: center;
-    border-bottom: 4px solid var(--accent);
-}
-
-header h1 {
-    margin: 0 0 16px;
-}
-
-nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-}
-
-nav a {
-    color: var(--neutral);
-    text-decoration: none;
-    font-weight: 600;
-}
-
-nav a:hover {
-    color: var(--accent-light);
-    text-decoration: underline;
-}
-
-nav a:focus-visible,
-.button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: 2px;
-}
-
-
-/* Main page content */
-
-main {
-    max-width: 960px;
-    margin: 32px auto;
-    padding: 0 24px;
-}
-
-.welcome,
-.content-box {
-    background-color: var(--neutral);
-    padding: 32px;
-    border-radius: 8px;
-    border: 1px solid var(--border-gray);
-    border-top: 4px solid var(--accent);
-}
-
-.contact-section {
+.github-section {
     margin-top: 32px;
 }
 
-
-/* Button style (used for links and form submit) */
-
-.button {
-    display: inline-block;
-    background-color: var(--accent);
-    color: var(--neutral);
-    font-family: 'Open Sans', sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-    padding: 16px 24px;
-    margin-top: 8px;
-    border-radius: 8px;
-    border: none;
-    cursor: pointer;
-}
-
-.button:hover {
-    background-color: var(--accent-dark);
-}
-
-
-/* Project cards using CSS Grid (Proximity & Similarity) */
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-    margin-top: 24px;
-}
-
-.project-card {
-    background-color: var(--neutral);
-    padding: 24px;
-    border-radius: 8px;
-    border-top: 4px solid var(--accent);
-    border-left: 1px solid var(--border-gray);
-    border-right: 1px solid var(--border-gray);
-    border-bottom: 1px solid var(--border-gray); 
-}
-
-.project-card h3 {
-    color: var(--accent);
-    margin-top: 0;
-    margin-bottom: 8px;
-}
-
-.project-card p {
-    margin-bottom: 0;
-}
-
-
-/* Accessible Contact Form Styles */
-
-.form-group {
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     margin-bottom: 24px;
 }
 
-label {
-    display: block;
-    font-weight: 600;
-    margin-bottom: 8px;
-}
-
-input[type="text"],
-input[type="email"],
-textarea {
-    width: 100%;
+.filter-btn {
+    background-color: var(--neutral);
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    border-radius: 8px;
     padding: 8px 16px;
     font-family: 'Open Sans', sans-serif;
     font-size: 16px;
-    border: 2px solid #555555;
-    border-radius: 8px;
-}
-
-.form-fieldset {
-    border: 2px solid var(--border-gray);
-    border-radius: 8px;
-    padding: 16px;
-    margin-bottom: 24px;
-}
-
-legend {
     font-weight: 600;
-    padding: 0 8px;
+    cursor: pointer;
 }
 
-.radio-option {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 8px;
-}
-
-.radio-option label {
-    margin-bottom: 0;
-    font-weight: 400;
-}
-
-.error-message {
-    color: var(--error);
-    font-weight: 600;
-    margin-top: 8px;
-    margin-bottom: 0;
-}
-
-.success-message {
-    color: var(--success);
-    font-weight: 600;
-    margin-top: 16px;
-    margin-bottom: 0;
-}
-
-
-/* Footer */
-
-footer {
-    background-color: var(--primary);
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--accent);
     color: var(--neutral);
-    text-align: center;
-    padding: 16px;
-    margin-top: 48px;
 }
 
-footer p {
-    margin: 0;
+.filter-btn:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
 }
 
-
-/* Tablet Screen */ 
-
-@media screen and (max-width: 768px) {
-    main {
-        margin: 24px auto;
-        padding: 0 16px;
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .welcome,
-    .content-box {
-        padding: 24px;
-    }
-}
-
-
-/* Mobile screens */
-
-@media screen and (max-width: 480px) {
-    header {
-        padding: 16px;
-    }
-
-    header h1 {
-        font-size: 24px;
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 8px;
-    }
-
-    main {
-        margin: 16px auto;
-        padding: 0 16px;
-    }
-
-    .welcome, 
-    .content-box,
-    .project-card {
-        padding: 16px;
-    }
-
-    h2 {
-        font-size: 21px;
-    }
-
-    .button {
-        display: block;
-        width: 100%;
-        text-align: center;
-    }
-
-    footer {
-        margin-top: 32px;
-    }
+/* Ensure hidden attribute always overrides display rules */
+[hidden] {
+    display: none !important;
 }
