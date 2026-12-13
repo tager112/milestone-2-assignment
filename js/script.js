@@ -7,7 +7,6 @@ const projectCards = document.querySelectorAll('.project-card');
 if (filterButtons.length > 0) {
     filterButtons.forEach(function(button) {
         button.addEventListener('click', function() {
-            // Update active button look and screen reader state
             filterButtons.forEach(function(btn) {
                 btn.classList.remove('active');
                 btn.setAttribute('aria-pressed', 'false');
@@ -15,7 +14,6 @@ if (filterButtons.length > 0) {
             button.classList.add('active');
             button.setAttribute('aria-pressed', 'true');
 
-            // Show or hide cards based on data-category
             const selectedCategory = button.getAttribute('data-filter');
 
             projectCards.forEach(function(card) {
@@ -46,7 +44,6 @@ if (contactForm) {
     const messageError = document.querySelector('#message-error');
     const formSuccess = document.querySelector('#form-success');
 
-    // Clear errors right away as the user types to fix each field
     nameInput.addEventListener('input', function() {
         if (nameInput.value.trim() !== '') {
             nameError.hidden = true;
@@ -68,7 +65,6 @@ if (contactForm) {
         }
     });
 
-    // Check all fields when the form is submitted
     contactForm.addEventListener('submit', function(event) {
         event.preventDefault();
         let isValid = true;
@@ -110,7 +106,7 @@ async function loadGitHubStats() {
 
     try {
         const response = await fetch('https://api.github.com/users/tager112');
-        
+
         if (!response.ok) {
             throw new Error('Could not reach GitHub API');
         }
