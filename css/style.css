@@ -249,7 +249,7 @@ footer p {
   display: none !important;
 }
 
-/* Tablet Layout */
+/* Tablet Layout (768px and below) */
 @media screen and (max-width: 768px) {
   main {
     margin: 24px auto;
@@ -267,7 +267,7 @@ footer p {
   }
 }
 
-/* Mobile Layout */
+/* Mobile Layout (480px and below) */
 @media screen and (max-width: 480px) {
   header {
     padding: 16px;
